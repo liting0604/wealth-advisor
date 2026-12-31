@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T18:11:10.528879+08:00",
-  "updated_display": "2026-12-31 18:11",
+  "updated": "2026-12-31T22:18:02.268877+08:00",
+  "updated_display": "2026-12-31 22:18",
   "total": 30,
   "success": 30,
   "failed": 0,
@@ -130,8 +130,8 @@
         "high": 70.9,
         "low": 68.5,
         "prev_close": 69.75,
-        "pe": -16.73,
-        "market_cap": "3920亿",
+        "pe": -16.72,
+        "market_cap": "3963亿",
         "volume": 20270000,
         "currency": "HKD"
       },
